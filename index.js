@@ -3,7 +3,7 @@
 const weatherForm = document.querySelector(".weatherForm");
 const addressInput= document.querySelector(".addressInput");
 const card = document.querySelector(".card");
-const APIKEY ="9645d7d7aaf092acf4108dc388992019";
+const APIKEY =API_CONFIG.APIKEY;
 const humidityDisplay = document.querySelector(".humidityDisplay");
 const descriptionDisplay = document.querySelector(".discriptionDisplay");
 const tempDisplay = document.querySelector(".tempDisplay");
